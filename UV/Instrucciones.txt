@@ -1,0 +1,23 @@
+SIMÓN DICE · IMPRESIÓN UV
+Riky Ramos
+Sistemas Digitales
+
+01_Carcasa
+Elige el PNG transparente o el SVG vectorial. Ambos contienen el mismo arte. Los textos del SVG están convertidos a curvas.
+Coloca la cara superior de la carcasa vacía hacia arriba, con el centro de la ventana circular bajo el centro del dibujo. Orienta el título hacia los botones verde y rojo.
+El lienzo mide 160 × 160 mm. Imprime al 100 %, en lectura normal (sin espejo).
+Si tu editor recorta el margen transparente, el dibujo visible mide aproximadamente 121.3 × 137.1 mm y su centro coincide con el de la pantalla. Conserva la proporción.
+La ilustración de montaje representa el plástico en gris y sirve para ubicar el arte. El exterior de los rótulos es transparente.
+
+02_Botones
+Centra un círculo de Ø 40,4 mm en la cara plana de cada tecla desmontada. Imprime las teclas separadas de la carcasa. Si tus teclas ya tienen color, imprime únicamente la carcasa.
+Vista de frente con el título arriba:
+    Arriba a la izquierda, verde. Arriba a la derecha, rojo.
+    Abajo a la izquierda, amarillo. Abajo a la derecha, azul.
+Elige el PNG de cada color o su equivalente en SVG. La cara plana de la tecla de 12 mm corregida mide Ø 41,6 mm. Quedan 0,6 mm por lado hasta el chaflán.
+
+CONTROLES DE MEMORIA CRONO
+Verde 2 s tras ganar o perder, nueva partida.
+Rojo 1 s, pausa una vez por partida. El juego continúa automáticamente a los 5 s.
+Amarillo 1 s en partida, vuelve a mostrar la secuencia del nivel. En portada, entra o sale del diagnóstico.
+Azul 5 s, entra en reposo o despierta. Suelta el botón entre ambos gestos.

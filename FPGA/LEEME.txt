@@ -1,0 +1,46 @@
+MEMORIA CRONO
+Tang Primer 25K, Dock 60033 y pantalla redonda GC9A01 de 240 × 240.
+Proyecto para GW5A-LV25MG121NC1/I0, revisión A. Reloj de 50 MHz.
+
+GRABAR EL JUEGO PARA ARRANQUE AUTOMÁTICO
+En Windows con GOWIN Programmer instalado puedes extraer todo el ZIP y ejecutar Grabar_Flash.cmd. El archivo busca el programador en el PATH y las carpetas habituales, comprueba el ID de la Tang y llama a la operación de escritura con verificación. También puedes grabarlo desde la interfaz siguiendo estos pasos.
+1. Conecta el USB-C del Dock y abre GOWIN Programmer. Ejecuta Scan Device y selecciona la Tang GW5A-25A.
+2. Abre Device Configuration. En Access Mode elige External Flash Mode 5A. En algunas versiones se llama External Flash Mode o External Flash Mode Arora V.
+3. En Operation selecciona exFlash Erase, Program, Verify 5A. El nombre también aparece con el sufijo Arora V o sin sufijo. La operación escribe y verifica la Flash externa.
+4. Selecciona impl/pnr/Memoria_Crono.fs. Deja la dirección inicial en 0x000000. Con GOWIN Programmer actual, selecciona Generic Flash para la detección automática. Si tu versión pide el modelo, el ejemplo del fabricante de la placa muestra GD25Q64C.
+5. Pulsa Save y Program/Configure. Espera el fin de la verificación. Después desconecta y vuelve a conectar la alimentación, con todos los botones sueltos. El juego debe abrirse por sí mismo.
+Para cambiar de proyecto más adelante, repite la grabación con el nuevo .fs. La misma operación reemplaza el programa anterior.
+El programa permanece en la Flash. El récord se guarda en RAM y vuelve a cero al cortar la alimentación.
+
+CÓMO JUGAR
+Toca un color y suéltalo. Escucha la secuencia de la FPGA. El pitido de TURNO abre un plazo de 5 segundos para tocar el siguiente color.
+Cada acierto da otros 5 segundos para el paso siguiente. La pantalla muestra los segundos restantes. Al vencer el plazo aparece PERDISTE / SIN TIEMPO, suena el aviso de derrota y se muestra el color esperado.
+Un toque corto de rojo, amarillo o azul iniciado dentro del plazo cuenta al soltarlo. Mantener una tecla desde la demostración no vale como respuesta.
+La cuenta funciona durante tu turno. El tiempo de la demostración queda fuera del plazo. El juego tiene 16 niveles.
+
+PAUSA DE CINCO SEGUNDOS
+Mantén rojo 1 segundo durante una partida. Al entrar en PAUSA se congela la secuencia o el tiempo del paso actual. La pantalla cuenta de 5 a 1. El juego continúa automáticamente al cumplirse los 5 segundos.
+Dispones de una pausa por partida, incluidos todos sus niveles. Durante TURNO, las dos rayas rojas junto al reloj indican pausa disponible. Las rayas atenuadas indican pausa utilizada. Una partida nueva vuelve a habilitarla. La pausa se activa con el mismo rótulo rojo de 1 segundo de la carcasa.
+
+OTROS CONTROLES
+Amarillo 1 segundo durante el juego. Repite la misma secuencia desde el principio del nivel. El reloj conserva el tiempo restante durante la repetición. En la portada, amarillo 1 segundo entra o sale del diagnóstico de botones.
+Verde 2 segundos tras perder o ganar. Comienza una nueva partida.
+Azul 5 segundos. Entra en reposo y termina la partida. Suéltalo y vuelve a mantenerlo 5 segundos para despertar. El rojo y el amarillo requieren toques de menos de 1 segundo para responder. El toque azul debe durar menos de 650 ms.
+Rojo y amarillo juntos 2 segundos. Reinician el controlador de la pantalla. Durante una partida siguen funcionando el reloj y los avisos del juego.
+Tras encender, el FPGA envía cuatro franjas y luego la portada. Si la pantalla sigue negra, puedes jugar con los tonos. El pitido inicial indica el envío de la imagen desde la FPGA.
+
+CÓDIGO FUENTE Y VERIFICACIÓN
+Abre Memoria_Crono.gprj en GOWIN IDE o ejecuta gw_sh compilar.tcl. El archivo compilado queda en impl/pnr/Memoria_Crono.fs.
+Con Python 3 e Icarus Verilog instalados, ejecuta python sim/verificar.py. Verificacion.txt reúne los resultados.
+La tabla de texto se regenera con python sim/letreros.py.
+
+REFERENCIAS DEL FABRICANTE
+Sipeed, programación de la Flash externa de la Tang Primer 25K
+https://wiki.sipeed.com/hardware/en/tang/tang-primer-25k/primer-25k.html
+https://wiki.sipeed.com/hardware/zh/tang/tang-primer-25k/assets/flash_mode.png
+
+GOWIN Programmer, sección 4.9.3, Flash externa de dispositivos Arora V, operación 54
+https://cdn.gowinsemi.com.cn/SUG502E.pdf
+
+GOWIN Programmer Education para Windows
+https://www.gowinsemi.com/en/document/main/database/1868/

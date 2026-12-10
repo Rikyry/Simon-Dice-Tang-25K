@@ -1,0 +1,10 @@
+{
+  "Process_Configuration_Verion": "1.0",
+  "TopModule": "simon_top",
+  "OUTPUT_BASE_NAME": "Memoria_Crono",
+  "Verilog_Standard": "Vlg_Std_2001",
+  "CPU": true,
+  "SSPI": true,
+  "Generate_Plain_Text_Timing_Report": true,
+  "Run_Timing_Driven": true
+}

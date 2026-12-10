@@ -1,0 +1,28 @@
+// Tang Primer 25K Dock 60033. Los nombres de bola aparecen en el reverso.
+IO_LOC "clk" E2;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+// J6 con el mismo PMOD BTN4+4 del CC07. Botones activos a nivel bajo.
+IO_LOC "btn_n[0]" F5;
+IO_LOC "btn_n[1]" G7;
+IO_LOC "btn_n[2]" H7;
+IO_LOC "btn_n[3]" J5;
+IO_PORT "btn_n[0]" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_PORT "btn_n[1]" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_PORT "btn_n[2]" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_PORT "btn_n[3]" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+// PMOD central. Todas estas señales van al módulo TFT de siete pines.
+IO_LOC "lcd_sck" K5;
+IO_LOC "lcd_sda" L11;
+IO_LOC "lcd_cs_n" L5;
+IO_LOC "lcd_dc" K11;
+IO_LOC "lcd_rst_n" E10;
+IO_PORT "lcd_sck" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_PORT "lcd_sda" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_PORT "lcd_cs_n" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4;
+IO_PORT "lcd_dc" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4;
+IO_PORT "lcd_rst_n" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4;
+// Dos salidas para piezo pasivo. Una resistencia de 1 kOhm en cada extremo.
+IO_LOC "piezo" E11;
+IO_PORT "piezo" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4;
+IO_LOC "piezo_b" A10;
+IO_PORT "piezo_b" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4;

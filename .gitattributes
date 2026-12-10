@@ -1,0 +1,7 @@
+* -text
+*.fs binary
+*.3mf binary
+*.stl binary
+*.wasm binary
+*.png binary
+*.zip binary

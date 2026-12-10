@@ -1,0 +1,8 @@
+*.gprj.user
+__pycache__/
+FPGA/sim/salida/
+FPGA/impl/*
+!FPGA/impl/Memoria_Crono_process_config.json
+!FPGA/impl/pnr/
+FPGA/impl/pnr/*
+!FPGA/impl/pnr/Memoria_Crono.fs

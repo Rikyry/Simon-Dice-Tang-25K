@@ -1,0 +1,22 @@
+MEMORIA CRONO · VERIFICACIÓN DIGITAL
+Tang Primer 25K, Dock 60033, GW5A-LV25MG121NC1/I0, revisión A.
+GOWIN V1.9.11.03 Education. Reloj objetivo de 50 MHz.
+Frecuencia máxima según GOWIN tras el enrutado: 55.924 MHz.
+Violaciones de setup: 0. Violaciones de hold: 0. Los 12 pines coinciden con el proyecto anterior.
+SHA-256 del archivo Memoria_Crono.fs:
+b55b45c159cb4a6f0cad62fe341668599dc3114b70f6d68481900e8bd7f0d3f1
+
+OK 16 niveles, 4 colores, derrota/victoria, antirrebote, controles de 2 y 5 segundos
+OK 3200 Hz, 64 flancos en 10 ms, contrafase
+OK 3600 Hz, 72 flancos en 10 ms, contrafase
+OK 4000 Hz, 80 flancos en 10 ms, contrafase
+OK 4500 Hz, 90 flancos en 10 ms, contrafase
+OK 2300 Hz, 46 flancos en 10 ms, contrafase
+OK 4200 Hz, 84 flancos en 10 ms, contrafase
+OK 1800 Hz, 36 flancos en 10 ms, contrafase
+OK pausa unica de 5000 ms, reanudacion exacta, toques al limite, repeticion, rescate y reinicio
+OK vencimiento exacto, ultimo tick, entrada tardia, plazo por acierto, repeticion y teclas retenidas
+OK entradas activas bajas, 4 pares de avisos, espera y retorno a inicio
+OK 13 pantallas de 240 x 240 pixeles
+OK SPI, 345600 pixeles, barras RGBW, pitido, portada, rescate a media trama, reposo y reencendido
+Los bancos comprimen el tiempo del reloj para verificar los intervalos lógicos. La identificación, escritura, verificación de la Flash física y comprobación del arranque corresponden a la placa conectada al programador.

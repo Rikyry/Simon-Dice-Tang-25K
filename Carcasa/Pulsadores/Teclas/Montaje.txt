@@ -1,0 +1,42 @@
+﻿TECLAS DE 12 MM  /  TANG PRIMER 25K
+
+Empieza por Tecla_12mm_libre.3mf. Imprime una unidad antes de preparar
+las demás. Conserva la carcasa, el marco, el asiento y el pulsador.
+
+Montaje
+1. Desconecta la alimentación. Presiona el pulsador sin la tecla y verifica
+   el clic y el retorno. Si ya está trabado, revisa primero su asiento.
+2. Alinea la guía lateral con la ranura del frente. Centra la pinza sobre
+   el vástago del pulsador. Encaja la tecla sin forzar las lengüetas.
+3. Presiona y suelta varias veces en el centro y cerca del borde. Comprueba
+   el clic, el retorno libre y la separación entre el borde y la carcasa.
+4. Si todo funciona, imprime las tres restantes con el archivo x3. El
+   archivo x4 sirve para imprimir un juego completo en una misma bandeja.
+5. Conserva los gráficos UV circulares de 40,4 mm. Aplícalos después
+   de confirmar el movimiento en tu montaje.
+
+Agarre
+La versión A mantiene los diámetros de la tecla anterior. La carpeta B
+incluye un agarre más cerrado por si el vástago queda flojo con A.
+Si la tecla no vuelve libremente, evita forzarla o apretar más la pinza.
+
+Impresión
+Bambu Lab X2D, boquilla de 0,4 mm, PLA Basic, placa PEI texturizada,
+capa de 0,20 mm, 3 paredes, 15 % de relleno, sin soportes. Mantén la
+cara plana sobre la cama y la escala al 100 %. Selecciona en el laminador
+el filamento y la placa instalados. Los 3MF son proyectos editables.
+Una unidad consume unos 5,7 g y tarda unos 18 min con este perfil.
+
+Medidas del modelo en reposo
+Diámetro exterior 43 mm. Altura total 14,58 mm. Cara plana de 41,6 mm.
+El borde sube 1,40 mm. La separación exterior pasa de 0,54 a 1,94 mm.
+La boca de la pinza se acorta 0,50 mm. La profundidad pasa de 3 a 2,5 mm.
+Se conservan el apoyo central, las dos lengüetas y la guía de orientación.
+Una esquina de un gancho lleva un rebaje para librar el soporte de la FPGA.
+
+Verificación digital
+Con el pulsador de referencia de 12 x 12 mm y 7,5 mm de altura total,
+la tecla admite 1,20 mm de desplazamiento en el modelo sin tocar las
+partes fijas. Esa cifra expresa espacio libre, no el recorrido eléctrico
+del pulsador. La altura real del vástago y las tolerancias de impresión
+afectan el ajuste. Falta comprobar el montaje físico.

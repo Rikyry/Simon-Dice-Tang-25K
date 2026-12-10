@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5A-25A" pn="GW5A-LV25MG121NC1/I0">gw5a25a-002</Device>
+    <FileList>
+        <File path="src/simon_top.v" type="file.verilog" enable="1"/>
+        <File path="src/avisador_fuet.v" type="file.verilog" enable="1"/>
+        <File path="src/juego_simon.v" type="file.verilog" enable="1"/>
+        <File path="src/gestos.v" type="file.verilog" enable="1"/>
+        <File path="src/botones.v" type="file.verilog" enable="1"/>
+        <File path="src/pantalla.v" type="file.verilog" enable="1"/>
+        <File path="src/spi_tx.v" type="file.verilog" enable="1"/>
+        <File path="src/tabla_gc9a01.v" type="file.verilog" enable="1"/>
+        <File path="src/tablero.v" type="file.verilog" enable="1"/>
+        <File path="src/tang25k.cst" type="file.cst" enable="1"/>
+        <File path="src/tang25k.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>
